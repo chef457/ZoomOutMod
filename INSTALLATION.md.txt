@@ -1,0 +1,17 @@
+# 📥 Installation Guide - Zoom Out Mod
+
+## For YouTube Viewers
+
+### **Quick Start (2 minutes)**
+
+#### Windows
+1. **Download** `ZoomOutMod.dll`
+2. **Press** `Win + R` and type: `%appdata%`
+3. Navigate to: `Roaming → Toum → plugins`
+4. **Paste** the DLL file here
+5. **Restart** Toum 1.6.0
+6. **Done!** Press `END` in-game to zoom out
+
+## Verification
+
+After installation, you should see in the Toum console:

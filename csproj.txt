@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net6.0</TargetFramework>
+        <LangVersion>10</LangVersion>
+        <Nullable>enable</Nullable>
+        <AssemblyName>ZoomOutMod</AssemblyName>
+        <RootNamespace>ZoomOutPlugin</RootNamespace>
+        <OutputType>Library</OutputType>
+        <Version>1.0.0</Version>
+        <Authors>chef457</Authors>
+        <Description>Zoom Out Mod for Mira API 4.0 - Toum 1.6.0 Compatible</Description>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Reference Include="Mira">
+            <HintPath>PATH_TO_MIRA_DLL\Mira.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine">
+            <HintPath>PATH_TO_UNITY_DLL\UnityEngine.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>PATH_TO_UNITY_DLL\UnityEngine.CoreModule.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>PATH_TO_AMONG_US_DLL\Assembly-CSharp.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="HarmonyX" Version="2.9.0" />
+    </ItemGroup>
+</Project>
